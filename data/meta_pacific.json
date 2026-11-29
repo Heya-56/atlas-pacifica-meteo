@@ -7,12 +7,12 @@
     130,
     270
   ],
-  "run": "2026-11-29T06:00Z",
-  "generated": "2026-11-29T13:45Z",
-  "pmin": 983.5,
-  "pmax": 1030.3,
+  "run": "2026-11-29T18:00Z",
+  "generated": "2026-11-29T23:04Z",
+  "pmin": 982.7,
+  "pmax": 1029.7,
   "arpege_errors": [
-    "https://object.data.gouv.fr/meteofrance-pnt/pnt/2026-11-29T06:00:00Z/arpege/025/SP1/arpege__025__SP1__000H024H__2026-11-29T06:00:00Z.grib2 -> <urlopen error timed out>",
-    "https://object.data.gouv.fr/meteofrance-pnt/pnt/2026-11-29T00:00:00Z/arpege/025/SP1/arpege__025__SP1__000H024H__2026-11-29T00:00:00Z.grib2 -> <urlopen error timed out>"
+    "https://object.data.gouv.fr/meteofrance-pnt/pnt/2026-11-29T12:00:00Z/arpege/025/SP1/arpege__025__SP1__000H024H__2026-11-29T12:00:00Z.grib2 -> <urlopen error timed out>",
+    "https://object.data.gouv.fr/meteofrance-pnt/pnt/2026-11-29T06:00:00Z/arpege/025/SP1/arpege__025__SP1__000H024H__2026-11-29T06:00:00Z.grib2 -> <urlopen error timed out>"
   ]
 }
