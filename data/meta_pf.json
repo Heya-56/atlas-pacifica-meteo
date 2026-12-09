@@ -7,12 +7,12 @@
     205,
     230
   ],
-  "run": "2026-12-08T12:00Z",
-  "generated": "2026-12-08T21:56Z",
-  "pmin": 1005.9,
-  "pmax": 1021.4,
+  "run": "2026-12-09T00:00Z",
+  "generated": "2026-12-09T06:43Z",
+  "pmin": 1005.2,
+  "pmax": 1022.8,
   "arpege_errors": [
-    "https://object.data.gouv.fr/meteofrance-pnt/pnt/2026-12-08T12:00:00Z/arpege/025/SP1/arpege__025__SP1__000H024H__2026-12-08T12:00:00Z.grib2 -> <urlopen error [Errno -2] Name or service not known>",
-    "https://object.data.gouv.fr/meteofrance-pnt/pnt/2026-12-08T06:00:00Z/arpege/025/SP1/arpege__025__SP1__000H024H__2026-12-08T06:00:00Z.grib2 -> <urlopen error [Errno -2] Name or service not known>"
+    "https://object.data.gouv.fr/meteofrance-pnt/pnt/2026-12-09T00:00:00Z/arpege/025/SP1/arpege__025__SP1__000H024H__2026-12-09T00:00:00Z.grib2 -> <urlopen error [Errno -2] Name or service not known>",
+    "https://object.data.gouv.fr/meteofrance-pnt/pnt/2026-12-08T18:00:00Z/arpege/025/SP1/arpege__025__SP1__000H024H__2026-12-08T18:00:00Z.grib2 -> <urlopen error [Errno -2] Name or service not known>"
   ]
 }
